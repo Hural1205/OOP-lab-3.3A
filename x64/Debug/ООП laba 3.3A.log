@@ -1,0 +1,12 @@
+﻿  Money.cpp
+  Money_Private.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Private.cpp(74,30): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Private.cpp(91,22): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Private.cpp(93,33): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  Money_Public.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Public.cpp(56,29): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Public.cpp(73,22): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\ООП laba 3.3A\Money_Public.cpp(75,32): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  Source.cpp
+  Generating Code...
+  ООП laba 3.3A.vcxproj -> C:\Users\LeGiOn\Desktop\палітєх\ООП laba 3.3A\x64\Debug\ООП laba 3.3A.exe
